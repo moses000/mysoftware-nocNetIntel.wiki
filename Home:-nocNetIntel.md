@@ -1,5 +1,5 @@
 Welcome to the mysoftware-nocNetIntel wiki!
-To address your goal of predicting site outages (today, tomorrow, and rest of the week) using the provided data sources, I’ll outline the data sources, their roles, and a structured approach to achieve outage prediction. The focus will be on leveraging the alarm data, alarm classifications, site details, site data availability, and ticket data with root cause analysis (RCA) to build a predictive model. Below is a detailed plan.
+To address the goal of predicting site outages (today, tomorrow, and rest of the week) using the provided data sources, I’ll outline the data sources, their roles, and a structured approach to achieve outage prediction. The focus will be on leveraging the alarm data, alarm classifications, site details, site data availability, and ticket data with root cause analysis (RCA) to build a predictive model. Below is a detailed plan.
 
 
 ### Explanation of the Approach
